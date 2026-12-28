@@ -2,5 +2,5 @@ apiVersion: v2
 name: pod-reloader-cop
 description: A Helm chart for https://github.com/sap/pod-reloader-cop
 type: application
-version: 0.1.142
-appVersion: v0.1.142
+version: 0.1.143
+appVersion: v0.1.143
